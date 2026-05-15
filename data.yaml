@@ -1,0 +1,8 @@
+path: D:/IDE/pycharm/test/yolo_test/database_k/12 Behaviors
+train: D:/IDE/pycharm/test/yolo_test/database_k/12 Behaviors/train/images
+test: D:/IDE/pycharm/test/yolo_test/database_k/12 Behaviors/test/images
+val: D:/IDE/pycharm/test/yolo_test/database_k/12 Behaviors/val/images
+
+# number of classes
+nc: 12
+names: ['Using_phone', 'bend', 'book', 'bow_head', 'hand-raising', 'phone', 'raise_head', 'reading', 'sleep', 'turn_head', 'upright', 'writing']
